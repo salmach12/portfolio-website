@@ -37,13 +37,6 @@
 }
 
 
-/* ---- Bonus B3 · wrong image path --------------------------------------
-   This file lives in css/, so images are one folder up (../images/). */
-body{
-  background-image:
-    linear-gradient(rgba(8,41,5,.85), rgba(2,48,8,.85)),
-    url('../images/background.jpg');
-}
 
 
 /* ---- Bonus B4 · two animations were both named "popIn" ----------------

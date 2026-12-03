@@ -4,7 +4,16 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Code & Projects — Salma Choukrallah</title>
+<meta name="description" content="Projects, research and skills: an interactive terminal, a hackathon-winning study app, a cozy web game and more.">
 <meta name="theme-color" content="#eee4c7">
+<link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Salma Choukrallah">
+<meta property="og:title" content="Code & Projects — Salma Choukrallah">
+<meta property="og:description" content="Projects, research and skills: an interactive terminal, a hackathon-winning study app, a cozy web game and more.">
+<meta property="og:image" content="https://portfolioo.choukrallahsalma420.workers.dev/images/og-image.jpg">
+<meta property="og:url" content="https://portfolioo.choukrallahsalma420.workers.dev/code">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&family=Fraunces:ital,wght@0,500;0,600;1,400;1,500&family=Work+Sans:wght@400;500;600;700&family=VT323&display=swap" rel="stylesheet">
@@ -35,7 +44,7 @@
     <!-- THE NEW DESKTOP LAYOUT -->
     <div class="retro-layout">
       
-      <!-- TOP ROW: TERMINAL & PROJECTS -->
+      <!-- TOP ROW: TERMINAL & RESEARCH -->
       <div class="top-row">
         
         <!-- 1. TERMINAL (LEFT) -->
@@ -48,15 +57,38 @@
           </div>
           <div class="terminal-body" id="termBody" role="log">
       
-            <div>C:\SALMA> TYPE 'help' TO SEE </div>
           </div>
           <div class="terminal-input-row">
             <span>C:\SALMA&gt;</span>
-            <input id="termInput" type="text" autocomplete="off" placeholder="try typing 'help' here...">
+            <input id="termInput" type="text" autocomplete="off" spellcheck="false" aria-label="Terminal command" placeholder="try typing 'help' here...">
           </div>
         </div>
 
-        <!-- 2. PROJECTS (RIGHT) -->
+        <!-- 2. RESEARCH (RIGHT) -->
+        <div class="retro-window">
+          <div class="window-titlebar">
+            <span>research.log</span>
+            <div class="window-controls">
+              <span>_</span><span>□</span><span>X</span>
+            </div>
+          </div>
+          <div class="projects-body">
+            <div class="project-item">
+              <p class="log-status">&gt; status: in progress <span class="blink">_</span></p>
+              <h3>Undergraduate Research Assistant</h3>
+              <p class="tech">Medical AI Lab · Prof. Xu Lei · School of AI, Sichuan University · Nov 2026 – now</p>
+              <p class="desc">Investigating pose estimation for previously unseen surgical instruments, with a focus on hypothesis-conditioned attention and iterative pose reasoning.</p>
+              <p class="desc">Conducting a literature review and presenting research progress at weekly lab meetings.</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- MIDDLE ROW: PROJECTS & ACHIEVEMENTS -->
+      <div class="top-row">
+
+        <!-- 3. PROJECTS (LEFT) -->
         <div class="retro-window">
           <div class="window-titlebar">
             <span>projects.exe</span>
@@ -66,10 +98,22 @@
           </div>
           <div class="projects-body">
             <div class="project-item">
+              <h3>抱佛脚自习室 · Last-Minute Study Room <span class="badge">★ 3rd place</span></h3>
+              <p class="tech">Team project · Frontend &amp; UI design · Nov 2026</p>
+              <p class="desc">An AI study room for students with an exam coming up very soon. Built in one day with my team at the TRAE on Campus @ SCU AI Coding Hackathon. I designed the interface and built the frontend.</p>
+              <a href="https://github.com/AMINA-ELHASNAOUY/WASA" target="_blank" rel="noopener" class="project-link">[Open GitHub ↗]</a>
+            </div>
+            <div class="project-item">
+              <h3>A Perfect Evening <span class="badge badge-wip">in progress</span></h3>
+              <p class="tech">Web game · HTML, CSS, JS · Game &amp; visual design</p>
+              <p class="desc">A cozy, storybook-style web game for unwinding after a long day. Players share how they're feeling, choose their evening activities (cooking, baking, making a hot drink, reading, journaling, sketching) and spend a slow evening in a hand-drawn autumn cottage with soft ASMR sounds.</p>
+              <a href="https://github.com/salmach12/a-perfect-evening" target="_blank" rel="noopener" class="project-link">[Open GitHub ↗]</a>
+            </div>
+            <div class="project-item">
               <h3>Portfolio Website</h3>
               <p class="tech">HTML, CSS, JS</p>
               <p class="desc">A multi-page personal site with an interactive terminal.</p>
-              <a href="https://github.com/salmach12" target="_blank" class="project-link">[Open GitHub ↗]</a>
+              <a href="https://github.com/salmach12/portfolio-website" target="_blank" rel="noopener" class="project-link">[Open GitHub ↗]</a>
             </div>
             <div class="project-item">
               <h3>Recursion Challenge</h3>
@@ -81,6 +125,41 @@
               <p class="tech">Python · HTTP</p>
               <p class="desc">Generates a time-based OTP and sends a JSON POST request with Basic Auth.</p>
             </div>
+          </div>
+        </div>
+
+        <!-- 4. ACHIEVEMENTS (RIGHT) -->
+        <div class="retro-window">
+          <div class="window-titlebar">
+            <span>achievements.txt</span>
+            <div class="window-controls">
+              <span>_</span><span>□</span><span>X</span>
+            </div>
+          </div>
+          <div class="projects-body">
+            <ul class="achievement-list">
+              <li>
+                <span class="ach-year">2026</span>
+                <div>
+                  <h3>3rd Place, TRAE on Campus AI Coding Hackathon</h3>
+                  <p class="desc">Awarded for 抱佛脚自习室, an AI study companion built in a one-day team sprint at Sichuan University. Invited by the International Office to present our work to junior students.</p>
+                </div>
+              </li>
+              <li>
+                <span class="ach-year">2026</span>
+                <div>
+                  <h3>Undergraduate Research Position, Medical AI Lab</h3>
+                  <p class="desc">Invited by Prof. Xu Lei to conduct research in computer vision for surgery at the School of AI, Sichuan University.</p>
+                </div>
+              </li>
+              <li>
+                <span class="ach-year">BSc</span>
+                <div>
+                  <h3>Belt and Road Scholarship</h3>
+                  <p class="desc">Full government scholarship awarded for undergraduate studies in Software Engineering at Sichuan University.</p>
+                </div>
+              </li>
+            </ul>
           </div>
         </div>
 
@@ -109,42 +188,8 @@
 
     </div>
 
-<script>
-  const navToggle = document.getElementById('navToggle');
-  const navLinks = document.getElementById('navLinks');
-  if(navToggle && navLinks) {
-    navToggle.addEventListener('click', ()=> navLinks.classList.toggle('open'));
-  }
-
-  const termBody = document.getElementById('termBody');
-  const termInput = document.getElementById('termInput');
-  if (termBody && termInput) {
-    const responses = {
-      help: "available commands: about, projects, skills, books, coffee",
-      about: "third-year software engineering student at Sichuan University.",
-      projects: "Check the window on the right to see my latest work!",
-      skills: "Python, JavaScript, HTML/CSS, Git, REST APIs.",
-      books: "My favourite book is 'Tuesdays with Morrie' by Mitch Albom.",
-      coffee: "Dark roast, less sugar, probably a third cup today."
-    };
-    function printLine(text){
-      const d = document.createElement('div');
-      d.textContent = text;
-      termBody.appendChild(d);
-      termBody.scrollTop = termBody.scrollHeight;
-    }
-    termInput.addEventListener('keydown', (e)=>{
-      if(e.key === 'Enter'){
-        const cmd = termInput.value.trim().toLowerCase();
-        if(cmd){
-          printLine('C:\\SALMA> ' + cmd);
-          printLine(responses[cmd] || 'command not found: ' + cmd + " — try 'help'");
-        }
-        termInput.value = '';
-      }
-    });
-  }
-</script>
-
+<script src="js/main.js"></script>
+<script src="js/animations.js"></script>
+<script src="js/code-page.js"></script>
 </body>
 </html>

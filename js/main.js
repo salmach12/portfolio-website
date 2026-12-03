@@ -135,7 +135,7 @@
     const secret = document.createElement('p');
     secret.id = 'secret';
     secret.setAttribute('role', 'status');
-    secret.textContent = 'you found the secret ✦ thank you for reading all the way down.'; // <- REPLACE with your own message
+    secret.textContent = 'you found the secret ✦ thank you for reading all the way down.';
     footer.appendChild(secret);
 
     document.addEventListener('keydown', (e) => {
