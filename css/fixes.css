@@ -144,10 +144,10 @@ a.vinyl{
 }
 
 
-/* ---- Item 24 · one honest line under the hero text ---------------------- */
+/* ---- Item 24 · second paragraph under the hero text ---------------------
+   Normal weight like the first paragraph; only the <strong> part is burgundy. */
 .hero-aim{
   margin-top:14px; max-width:520px;
-  font-weight:600; color:var(--burgundy);
   text-shadow:0 0 10px rgba(242,234,217,.9);
 }
 
@@ -224,4 +224,67 @@ a.vinyl{
 
 @media (max-width:760px){
   .polaroid{ width:min(300px, 100%); }
+}
+
+/* ---- Menu: hobby pages grouped under "Off-screen" ----------------------
+   Desktop: a small dropdown that opens on hover, keyboard focus or click.
+   Mobile (860px and below): the four links are shown inside the side menu. */
+.nav-more{ position:relative; }
+.nav-more-btn{
+  display:inline-flex; align-items:center; gap:6px;
+  font-family:'Caveat', cursive; font-size:1.15rem; font-weight:600;
+  color:var(--ink); cursor:pointer;
+  padding:5px 16px; border-radius:22px;
+  background:#f8f4c0; border:1.5px solid var(--paper-line);
+  transition:background-color .2s ease, color .2s ease;
+}
+.nav-more-btn:hover{ background:#efe3a4; }
+.nav-more.is-current > .nav-more-btn{
+  background:var(--burgundy); color:#fbf6ea; border-color:var(--burgundy);
+}
+.nav-caret{ font-size:.8em; transition:transform .2s ease; }
+
+.nav-sub{
+  list-style:none;
+  position:absolute; top:calc(100% + 8px); right:0; z-index:120;
+  display:flex; flex-direction:column; gap:6px;
+  min-width:150px; padding:10px;
+  background:var(--cream);
+  border:1.5px solid var(--paper-line); border-radius:16px;
+  box-shadow:0 10px 24px rgba(0,0,0,.12);
+  opacity:0; visibility:hidden; transform:translateY(-4px);
+  transition:opacity .2s ease, transform .2s ease, visibility 0s linear .2s;
+}
+/* invisible bridge so the menu does not close while the mouse moves down */
+.nav-sub::before{ content:""; position:absolute; left:0; right:0; top:-10px; height:10px; }
+.nav-sub a{ display:block; text-align:center; }
+
+@media (min-width:861px){
+  .nav-more:hover .nav-sub,
+  .nav-more:focus-within .nav-sub,
+  .nav-more.open .nav-sub{
+    opacity:1; visibility:visible; transform:none;
+    transition:opacity .2s ease, transform .2s ease, visibility 0s;
+  }
+  .nav-more:hover .nav-caret,
+  .nav-more.open .nav-caret{ transform:rotate(180deg); }
+}
+
+@media (max-width:860px){
+  .nav-more{ width:100%; }
+  .nav-more-btn{
+    width:100%; justify-content:center;
+    font-size:1rem; padding:4px 0;
+    background:none; border:0; border-top:1px dashed var(--paper-line); border-radius:0;
+    color:var(--rust); cursor:default; pointer-events:none;
+  }
+  .nav-more.is-current > .nav-more-btn{ background:none; color:var(--rust); }
+  .nav-caret{ display:none; }
+  .nav-sub{
+    position:static; opacity:1; visibility:inherit; transform:none;
+    align-items:center;
+    min-width:0; padding:4px 0 0; gap:12px;
+    background:none; border:0; box-shadow:none;
+  }
+  .nav-sub::before{ display:none; }
 }

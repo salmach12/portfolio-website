@@ -299,7 +299,7 @@
       if (Math.abs(d) > 50) show(idx + (d < 0 ? 1 : -1));
     });
     const intro = document.querySelector('#photos .section-intro');
-    if (intro) intro.textContent = 'Click a photo to see it bigger.';
+    if (intro) intro.textContent = 'A few moments I didn’t want to forget. Click a photo to see it bigger.';
   }
 
   /* ---- About page: hear each language ---------------------------------- */

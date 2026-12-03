@@ -39,6 +39,25 @@
     if (clean(a.getAttribute('href')) === here) a.setAttribute('aria-current', 'page');
   });
 
+  /* ---- "Off-screen" dropdown (Music, Books, Photos, Films) -----------------
+     Hover and keyboard focus open it through CSS; this adds click/tap support
+     and highlights the button when you are on one of those pages. */
+  const more    = document.querySelector('.nav-more');
+  const moreBtn = document.getElementById('navMoreBtn');
+  if (more && moreBtn) {
+    const setMore = (open) => {
+      more.classList.toggle('open', open);
+      moreBtn.setAttribute('aria-expanded', String(open));
+    };
+    moreBtn.addEventListener('click', (e) => {
+      e.stopPropagation();
+      setMore(!more.classList.contains('open'));
+    });
+    document.addEventListener('click', (e) => { if (!more.contains(e.target)) setMore(false); });
+    document.addEventListener('keydown', (e) => { if (e.key === 'Escape') setMore(false); });
+    if (more.querySelector('a[aria-current="page"]')) more.classList.add('is-current');
+  }
+
   /* ---- Click-to-reveal cards: books, films, travel stamps (Items 26, 27) ----- */
   document.querySelectorAll('.card-toggle').forEach((btn) => {
     const card = btn.parentElement;

@@ -22,20 +22,26 @@
 <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css" />
 
 <link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/fixes.css">
 </head>
 <body>
 
 <nav aria-label="Main">
   <div class="nav-mark">Salma Choukrallah</div>
-  <button class="nav-toggle" id="navToggle" type="button" aria-label="Menu">☰</button>
+  <button class="nav-toggle" id="navToggle" type="button" aria-label="Menu" aria-expanded="false" aria-controls="navLinks">☰</button>
   <ul class="nav-links" id="navLinks">
     <li><a href="index.html">Home</a></li>
     <li><a href="about.html">About</a></li>
     <li><a href="code.html">Code</a></li>
-    <li><a href="music.html">Music</a></li>
-    <li><a href="books.html">Books</a></li>
-    <li><a href="photos.html">Photos</a></li>
-    <li><a href="films.html">Films</a></li>
+    <li class="nav-more">
+      <button class="nav-more-btn" id="navMoreBtn" type="button" aria-expanded="false" aria-controls="navSub">Off-screen <span class="nav-caret" aria-hidden="true">▾</span></button>
+      <ul class="nav-sub" id="navSub">
+        <li><a href="music.html">Music</a></li>
+        <li><a href="books.html">Books</a></li>
+        <li><a href="photos.html">Photos</a></li>
+        <li><a href="films.html">Films</a></li>
+      </ul>
+    </li>
     <li><a href="contact.html">Contact</a></li>
   </ul>
 </nav>
@@ -116,14 +122,9 @@
               <a href="https://github.com/salmach12/portfolio-website" target="_blank" rel="noopener" class="project-link">[Open GitHub ↗]</a>
             </div>
             <div class="project-item">
-              <h3>Recursion Challenge</h3>
-              <p class="tech">Python</p>
-              <p class="desc">Solved an input-processing problem without loops, using recursion and edge cases.</p>
-            </div>
-            <div class="project-item">
-              <h3>API Client</h3>
-              <p class="tech">Python · HTTP</p>
-              <p class="desc">Generates a time-based OTP and sends a JSON POST request with Basic Auth.</p>
+              <h3>Python Exercises</h3>
+              <p class="tech">Python · HTTP · Recursion</p>
+              <p class="desc">Two smaller problems: an input-processing challenge solved with recursion only (no loops), and an API client that generates a time-based OTP and sends a JSON POST request with Basic Auth.</p>
             </div>
           </div>
         </div>
@@ -180,13 +181,14 @@
               <li><i class="devicon-javascript-plain"></i> <span class="code-line">>> </span> JavaScript</li>
               <li><i class="devicon-html5-plain"></i> <span class="code-line">>> </span> HTML & CSS</li>
               <li><i class="devicon-git-plain"></i> <span class="code-line">>> </span> Git & GitHub</li>
-              <li><i class="devicon-cloudflare-plain"></i> <span class="code-line">>> </span> Cloudflare</li>
+              <li><i class="devicon-cloudflare-plain"></i> <span class="code-line">>> </span> Cloudflare Workers</li>
             </ul>
           </div>
         </div>
       </div>
 
     </div>
+</main>
 
 <script src="js/main.js"></script>
 <script src="js/animations.js"></script>

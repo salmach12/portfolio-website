@@ -29,10 +29,15 @@
     <li><a href="index.html">Home</a></li>
     <li><a href="about.html">About</a></li>
     <li><a href="code.html">Code</a></li>
-    <li><a href="music.html">Music</a></li>
-    <li><a href="books.html">Books</a></li>
-    <li><a href="photos.html">Photos</a></li>
-    <li><a href="films.html">Films</a></li>
+    <li class="nav-more">
+      <button class="nav-more-btn" id="navMoreBtn" type="button" aria-expanded="false" aria-controls="navSub">Off-screen <span class="nav-caret" aria-hidden="true">▾</span></button>
+      <ul class="nav-sub" id="navSub">
+        <li><a href="music.html">Music</a></li>
+        <li><a href="books.html">Books</a></li>
+        <li><a href="photos.html">Photos</a></li>
+        <li><a href="films.html">Films</a></li>
+      </ul>
+    </li>
     <li><a href="contact.html">Contact</a></li>
   </ul>
 </nav>
@@ -41,25 +46,21 @@
   <section id="photos">
     <p class="section-tag">Things I thought were worth remembering</p>
     <h2 class="section-title">Photography</h2>
-    <p class="section-intro">Hover a photo for the memory behind it.</p>
+    <p class="section-intro">A few moments I didn’t want to forget.</p>
     
     <div class="photo-scatter">
-      <!-- Existing 5 photos -->
-      <div class="pframe"><div class="washi"></div><div class="pph"><img src="images/photo1.webp" alt="photo"></div><div class="cap">[ ❤︎ ]</div></div>
-      <div class="pframe"><div class="washi blue"></div><div class="pph"><img src="images/photo2.webp" alt="photo"></div><div class="cap">[ ♥︎ ]</div></div>
-      <div class="pframe"><div class="washi pink"></div><div class="pph"><img src="images/photo3.webp" alt="photo"></div><div class="cap">[ ♡ ]</div></div>
-      <div class="pframe"><div class="washi"></div><div class="pph"><img src="images/photo4.webp" alt="photo"></div><div class="cap">[ ♡⃝ ]</div></div>
-      <div class="pframe"><div class="washi blue"></div><div class="pph"><img src="images/photo5.webp" alt="photo"></div><div class="cap">[ ❥ ]</div></div>
-      
-      <!-- 4 NEW photo slots -->
-      <div class="pframe"><div class="washi pink"></div><div class="pph"><img src="images/photo6.webp" alt="photo"></div><div class="cap">[ ✦ ]</div></div>
-      <div class="pframe"><div class="washi"></div><div class="pph"><img src="images/photo7.webp" alt="photo"></div><div class="cap">[ ✧ ]</div></div>
-      <div class="pframe"><div class="washi blue"></div><div class="pph"><img src="images/photo8.webp" alt="photo"></div><div class="cap">[ ★ ]</div></div>
-      <div class="pframe"><div class="washi pink"></div><div class="pph"><img src="images/photo9.webp" alt="photo"></div><div class="cap">[ ☆ ]</div></div>
-          <div class="pframe"><div class="washi"></div><div class="pph"><img src="images/photo10.webp" alt="photo"></div><div class="cap">[ ✧ ]</div></div>
-      <div class="pframe"><div class="washi blue"></div><div class="pph"><img src="images/photo11.webp" alt="photo"></div><div class="cap">[ ★ ]</div></div>
-      <div class="pframe"><div class="washi pink"></div><div class="pph"><img src="images/photo12.webp" alt="photo"></div><div class="cap">[ ☆ ]</div></div>
-    </div>
+      <div class="pframe"><div class="washi"></div><div class="pph"><img src="images/photo1.webp" alt="Sunset behind trees in a park"></div><div class="cap">[ ❤︎ ]</div></div>
+      <div class="pframe"><div class="washi blue"></div><div class="pph"><img src="images/photo2.webp" alt="A bus painted with sunflowers, parked under willow trees"></div><div class="cap">[ ♥︎ ]</div></div>
+      <div class="pframe"><div class="washi pink"></div><div class="pph"><img src="images/photo3.webp" alt="A pink vintage bus parked on the grass"></div><div class="cap">[ ♡ ]</div></div>
+      <div class="pframe"><div class="washi"></div><div class="pph"><img src="images/photo4.webp" alt="A pond with lily pads and green banks"></div><div class="cap">[ ♡⃝ ]</div></div>
+      <div class="pframe"><div class="washi blue"></div><div class="pph"><img src="images/photo5.webp" alt="Inside a metro carriage"></div><div class="cap">[ ❥ ]</div></div>
+      <div class="pframe"><div class="washi pink"></div><div class="pph"><img src="images/photo6.webp" alt="A small boat on a canal lined with yellow buildings"></div><div class="cap">[ ✦ ]</div></div>
+      <div class="pframe"><div class="washi"></div><div class="pph"><img src="images/photo7.webp" alt="Café tables by a canal at sunset"></div><div class="cap">[ ✧ ]</div></div>
+      <div class="pframe"><div class="washi blue"></div><div class="pph"><img src="images/photo8.webp" alt="A market stall full of brass teapots, lanterns and clocks"></div><div class="cap">[ ★ ]</div></div>
+      <div class="pframe"><div class="washi pink"></div><div class="pph"><img src="images/photo9.webp" alt="A framed black-and-white photo of a couple leaning against a wall"></div><div class="cap">[ ☆ ]</div></div>
+      <div class="pframe"><div class="washi"></div><div class="pph"><img src="images/photo10.webp" alt="Two orange chairs and a striped umbrella on a beach"></div><div class="cap">[ ✧ ]</div></div>
+      <div class="pframe"><div class="washi blue"></div><div class="pph"><img src="images/photo11.webp" alt="A canal walkway with a bridge and pastel buildings"></div><div class="cap">[ ★ ]</div></div>
+      <div class="pframe"><div class="washi pink"></div><div class="pph"><img src="images/photo12.webp" alt="A wide beach at low tide with white houses behind it"></div><div class="cap">[ ☆ ]</div></div>
     </div>
   </section>
 

@@ -19,7 +19,7 @@ I'm a third-year Software Engineering student at Sichuan University (Chengdu, Ch
 | **Code** | A working terminal, my projects, research and achievements, styled as retro desktop windows |
 | **Music** | Favourite artists as vinyl records, plus a cassette that opens my playlist |
 | **Books** | A bookshelf; click a book to read my note on it |
-| **Photos** | A polaroid wall; hover a photo for the memory behind it |
+| **Photos** | A polaroid wall; click a photo to see it bigger |
 | **Films** | My top four films |
 | **Contact** | Email, GitHub, LinkedIn and my CV |
 
